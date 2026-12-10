@@ -1,0 +1,11 @@
+<svg width="160" height="38" viewBox="0 0 160 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pillActive" x1="0" y1="0" x2="160" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="158" height="36" rx="18" fill="url(#pillActive)" stroke="#60A5FA" stroke-width="1.2"/>
+  <circle cx="26" cy="19" r="4" fill="#BAE6FD"/>
+  <text x="88" y="23" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.8" fill="#FFFFFF">RU · РУССКИЙ</text>
+</svg>
