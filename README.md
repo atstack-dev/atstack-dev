@@ -60,6 +60,15 @@ To move fast without sacrificing quality, I combine responsive frontend engineer
 
 ---
 
+### Featured Projects
+
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[PulseForge](https://github.com/atstack-dev/pulseforge-fit)** | Full-scale athletic training studio with 1RM PR tracking, workout timers, multi-week splits, and BMR/TDEE nutrition planner. | `Java 21` · `REST API` · `UI` | **[Live Demo](https://atstack-dev.github.io/pulseforge-fit/)** · [Code](https://github.com/atstack-dev/pulseforge-fit) |
+| **[BazaarCraft](https://github.com/atstack-dev/bazaarcraft-market)** | Multi-vendor artisan bazaar marketplace with live stock control, promo checkout, delivery tracking, reviews, and seller portal. | `Java 21` · `REST API` · `UI` | **[Live Demo](https://atstack-dev.github.io/bazaarcraft-market/)** · [Code](https://github.com/atstack-dev/bazaarcraft-market) |
+
+---
+
 ### How Every Project Is Built
 
 1. **Instant Live Preview:** Every repository is deployed on Vercel or GitHub Pages so reviewers can test the live product in one click.

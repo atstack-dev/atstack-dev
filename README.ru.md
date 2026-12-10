@@ -60,6 +60,15 @@
 
 ---
 
+### Избранные проекты
+
+| Проект | Описание | Стек | Ссылки |
+| :--- | :--- | :--- | :--- |
+| **[PulseForge](https://github.com/atstack-dev/pulseforge-fit)** | Фитнес-платформа и студия тренировок с расчётом 1ПМ, таймерами, программами сплитов и калькулятором питания BMR/TDEE. | `Java 21` · `REST API` · `UI` | **[Live Demo](https://atstack-dev.github.io/pulseforge-fit/)** · [Код](https://github.com/atstack-dev/pulseforge-fit) |
+| **[BazaarCraft](https://github.com/atstack-dev/bazaarcraft-market)** | Цифровой базар нескольких продавцов с контролем склада, промокодами, трекингом заказов, отзывами и кабинетом продавца. | `Java 21` · `REST API` · `UI` | **[Live Demo](https://atstack-dev.github.io/bazaarcraft-market/)** · [Код](https://github.com/atstack-dev/bazaarcraft-market) |
+
+---
+
 ### Как устроен каждый проект
 
 1. **Мгновенный просмотр:** каждый репозиторий развёрнут на Vercel или GitHub Pages и открывается прямо в браузере.
